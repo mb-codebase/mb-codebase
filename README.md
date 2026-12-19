@@ -11,5 +11,3 @@ CFA charterholder with fourteen years in investments. I build models and data pi
 ## Stack
 
 Python · Kedro · Pandas · Pandera · Pytest · Anthropic API · LangGraph · Streamlit · Docker · GitHub Actions · Azure Container Apps
-
-These are personal projects, written on public data. The repositories are private for now.
